@@ -1,6 +1,8 @@
 // next.config.mjs
 import createMDX from '@next/mdx'
+import createNextIntlPlugin from 'next-intl/plugin'
 
+const withNextIntl = createNextIntlPlugin()
 const withMDX = createMDX()
 
 /** @type {import('next').NextConfig} */
@@ -14,4 +16,4 @@ const nextConfig = {
   pageExtensions: ['ts', 'tsx', 'md', 'mdx'],
 }
 
-export default withMDX(nextConfig)
+export default withNextIntl(withMDX(nextConfig))

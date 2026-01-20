@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "About me",
+    "description": "A Full Stack developer focused on creating useful and well-finished products. Here's my journey and my personal Tech Radar.",
+    "timeline": "Timeline",
+    "techRadar": "Tech Radar"
+  },
+  "home": {
+    "projects": "Projects and Repositories",
+    "featured": "Featured"
+  },
+  "blog": {
+    "title": "Blog",
+    "readMore": "Read more"
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Get in touch",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send"
+    }
+  },
+  "footer": {
+    "builtWith": "Built with Next.js and Tailwind CSS"
+  }
+}

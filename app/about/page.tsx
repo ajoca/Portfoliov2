@@ -7,6 +7,7 @@ export const metadata = { title: 'Sobre mí — Alan Canto' }
 
 export default function AboutPage() {
   const items = [
+    { year: '2026', title: 'Nuevos proyectos en IA y desarrollo web', desc: 'Explorando integraciones avanzadas de LLMs y optimizaciones en Next.js.' },
     { year: '2025', title: 'Shelter — lockers para turistas (cofundador)', desc: 'Mapa interactivo, reservas y pricing; visión futura con lockers inteligentes.' },
     { year: '2025', title: 'Sistema reservas hoteleras', desc: 'Backend + dominio + diagrama de clases + persistencia MySQL.' },
     { year: '2024', title: 'Game-Shop', desc: 'E-commerce de videojuegos con roles y dashboard.', link: 'https://github.com/ajoca' },
